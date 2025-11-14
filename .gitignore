@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+
+# Artifacts
+challenge.xlsx
